@@ -1,6 +1,7 @@
 import React from 'react';
 import Banner from '../../Components/Banner';
 import MovieRow from '../../Components/MovieRow';
+import Footer from '../../Components/Footer';
 
 const Home = () => {
     return (
@@ -23,6 +24,7 @@ const Home = () => {
                 <MovieRow title="Thriller Movies" fetchURL="https://api.imdbapi.dev/titles?genres=Thriller&types=MOVIE"/>
                 <MovieRow title="Popular Animation" fetchURL="https://api.imdbapi.dev/titles?genres=Animation&types=MOVIE "/>
             </div>
+            
         </div>
     );
 };
